@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>VueJS_intro</title>
+</head>
+<body>
+<div id="app">
+    {{ message }}
+</div>
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script>
+    const app = Vue.createApp({
+        data() {
+            return {
+                message: "Hello World!"
+            }
+        }
+    })
+    app.mount('#app')
+</script>
+</body>
+</html>
